@@ -1,0 +1,58 @@
+name: Feed change proposal
+description: Propose or discuss a change to a BMOS feed standard version
+title: "Proposal: "
+labels: ["proposal", "feed"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this to propose or discuss a standard change. For an exact text/schema change that's ready to accept, open a pull request instead.
+  - type: input
+    id: storefront
+    attributes:
+      label: Storefront / integration tested
+      placeholder: store + storefront_id, or integration context
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What real implementation problem did you hit?
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current feed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: requested
+    attributes:
+      label: Requested field or behavior
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example JSON (before / after)
+      render: json
+  - type: textarea
+    id: compat
+    attributes:
+      label: Backwards compatibility notes
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Public-data sensitivity
+      description: Any cost / margin / wholesale / strategy risk? Could a competitor misuse it?
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where should this data live?
+      options:
+        - Public feed
+        - Private authenticated API
+        - Both
+        - Not sure
