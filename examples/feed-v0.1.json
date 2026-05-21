@@ -1,0 +1,32 @@
+{
+  "feed_version": "0.1",
+  "storefront_id": "39650790-25aa-4207-8ac0-94252fbbc795",
+  "storefront_name": "Salt Rimmer Store",
+  "products": [
+    {
+      "id": "prod_001",
+      "sku": "A-SSP-L-GREEN-2TIER",
+      "title": "Salt Rimmer 2-Tier Green",
+      "description": "Two-tier salt rimmer for cocktail service.",
+      "image_link": "https://cdn.example.com/products/A-SSP-L-GREEN-2TIER/image_1.jpg",
+      "link": "https://saltrimmer.com/products/salt-rimmer-2-tier-green",
+      "canonical_link": "",
+      "price": "29.99",
+      "currency": "USD",
+      "availability": "in_stock",
+      "inventory_quantity": 24,
+      "gtin": "",
+      "mpn": "",
+      "brand": "BMOS Demo Brand",
+      "product_category": "",
+      "variants": [],
+      "return_policy": "",
+      "buy_action": {
+        "type": "BuyAction",
+        "endpoint": "https://secure.checkout.best/buy/prod_001",
+        "payment_rails": ["card"]
+      }
+    }
+  ]
+}
+
